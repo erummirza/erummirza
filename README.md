@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Erum Mirza
 
-### Senior Software Engineer | 8+ Years .NET & Full-Stack Development | Banking, Healthcare & CRM Integration | AI/RAG Explorer
+### Senior Software Engineer | n8n | 8+ Years .NET & Full-Stack Development | Banking, Healthcare & CRM Integration | AI/RAG Explorer
 
 💻 Building enterprise, web, integration and AI-powered applications.
 
